@@ -2,6 +2,9 @@
 (function () {
   "use strict";
 
+  // Reveal animations only hide content once JS is running; without JS everything stays visible.
+  document.documentElement.classList.add("js");
+
   var cfg = window.TGR_CONFIG || {};
   var params = new URLSearchParams(window.location.search);
   var isAdmin = params.get("admin") === "1" || params.get("nobot") === "1";

@@ -844,6 +844,19 @@ td.no { color: #8f2a20; font-weight: 600; }
 .wizard-actions { display: flex; justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 22px; }
 .wizard-actions .btn { min-width: 130px; }
 .wizard-note { font-family: var(--mono); font-size: 10px; line-height: 1.5; letter-spacing: 0.03em; text-transform: uppercase; color: var(--muted); margin: 14px 0 0; }
+
+/* Code lookup */
+.code-chip-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 18px 0 20px; }
+.code-chip { appearance: none; border: 1.5px solid var(--line-strong); background: var(--white); color: var(--ink); border-radius: 14px; padding: 16px 8px; font-family: var(--mono); font-size: 22px; font-weight: 600; line-height: 1; cursor: pointer; transition: transform 0.14s ease, background 0.14s ease, color 0.14s ease, border-color 0.14s ease; }
+.code-chip:hover { border-color: var(--orange); background: #fff8f0; transform: translateY(-2px); }
+.code-chip.is-active { background: var(--ink); color: var(--amber); border-color: var(--ink); }
+.code-search-row { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; }
+.code-search-row .field { flex: 1 1 220px; }
+.code-search-row .btn { flex: none; }
+@media (max-width: 640px) {
+  .code-chip-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .code-chip { font-size: 19px; padding: 13px 6px; border-radius: 11px; }
+}
 .wizard-start-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .wizard-start-card { text-align: left; display: flex; flex-direction: column; gap: 12px; background: var(--white); border: 1.5px solid var(--line-strong); border-radius: 16px; padding: 20px; cursor: pointer; transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease; }
 .wizard-start-card:hover { border-color: var(--orange); box-shadow: 0 8px 0 rgba(23, 33, 27, 0.12); transform: translateY(-2px); }
@@ -930,9 +943,10 @@ legend { font-family: var(--display); font-size: 1.35rem; font-weight: 700; text
 .sticky-cta-card .check-list svg { color: var(--amber); }
 .sticky-cta-card .btn { width: 100%; }
 
-/* Reveal on scroll */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
-.reveal.is-visible { opacity: 1; transform: none; }
+/* Reveal on scroll — visible by default if JavaScript fails or is disabled */
+.reveal { opacity: 1; transform: none; }
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
@@ -1032,7 +1046,7 @@ legend { font-family: var(--display); font-size: 1.35rem; font-weight: 700; text
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal, .js .reveal { opacity: 1; transform: none; }
 }
 
 @media print {
