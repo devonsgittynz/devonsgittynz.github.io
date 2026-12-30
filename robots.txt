@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devonsgittynz.github.io/sitemap.xml

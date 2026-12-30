@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1KZ-TE Hard Starting: Hot vs Cold Changes Everything | 3rdGen Rescue</title>
+  <meta name="description" content="Does your 1KZ-TE start fine cold but struggle hot, or the reverse? The temperature at which it struggles changes the suspect list. A safe diagnostic guide for Hilux Surf and Prado 90 owners.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://devonsgittynz.github.io/articles/1kz-te-hard-start-hot-vs-cold.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="3rdGen Rescue">
+  <meta property="og:title" content="1KZ-TE Hard Starting: Hot vs Cold Changes Everything">
+  <meta property="og:description" content="Cold start points to glow, battery and air. Hot start points to fuel prime, pump internals and heat-soaked electrics. Here is how to test both.">
+  <meta property="og:url" content="https://devonsgittynz.github.io/articles/1kz-te-hard-start-hot-vs-cold.html">
+  <meta property="og:image" content="https://devonsgittynz.github.io/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="1KZ-TE Hard Starting: Hot vs Cold Changes Everything">
+  <meta name="twitter:description" content="Cold start points to glow, battery and air. Hot start points to fuel prime, pump internals and heat-soaked electrics. Here is how to test both.">
+  <meta name="twitter:image" content="https://devonsgittynz.github.io/assets/img/og-default.png">
+  <meta name="theme-color" content="#17211b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js"></script>
+  <script defer src="/assets/js/main.js"></script>
+  
+  <script defer src="/assets/js/article.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"1KZ-TE Hard Starting: Hot vs Cold Changes Everything | 3rdGen Rescue","description":"Does your 1KZ-TE start fine cold but struggle hot, or the reverse? The temperature at which it struggles changes the suspect list. A safe diagnostic guide for Hilux Surf and Prado 90 owners.","url":"https://devonsgittynz.github.io/articles/1kz-te-hard-start-hot-vs-cold.html","isPartOf":{"@type":"WebSite","name":"3rdGen Rescue","url":"https://devonsgittynz.github.io/"}}</script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement" role="note">
+    <span class="announcement__tag">Free</span>
+    <span>New: the 1KZ-TE Roadside Rescue Checklist — no email required.</span>
+    <a href="/checklist.html">Get the PDF <span aria-hidden="true">→</span></a>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="3rdGen Rescue home">
+        <span class="brand-mark" aria-hidden="true"><span>3</span></span>
+        <span class="brand-text"><strong>3rdGen</strong><em>Rescue</em></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/wizard.html">Free wizard</a><a href="/kit.html">Rescue Kit</a><a href="/review.html">Diagnostic Review</a><a href="/articles/index.html" class="is-active" aria-current="page">Guides</a><a href="/about.html">About</a><a href="/wizard.html" class="btn btn--sm btn--primary header-cta">Free symptom check <span class="arrow" aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<section class="article-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/articles/index.html">Guides</a><span>/</span><span aria-current="page">1KZ-TE hard starting</span></nav>
+    <div class="article-hero__meta"><span class="tag tag--orange">1KZ-TE · Starting</span><span>Updated 30 December 2026</span><span>9 min read</span></div>
+    <h1>1KZ-TE hard starting: hot vs cold changes everything.</h1>
+    <p class="lead">“Hard to start” is not one fault. A 1KZ-TE that struggles cold is telling you something different from one that starts instantly cold but fights you after a warm shutdown. Get the temperature pattern right and the suspect list gets much shorter.</p>
+    <div class="article-banner">
+      <div class="article-banner__inner">
+        <p class="article-banner__label">The short version</p>
+        <p class="article-banner__title">Cold = glow, battery, air. Hot = prime, pump internals, heat-soaked electrics.</p>
+        <p class="article-banner__sub">Same engine, different physics. Test the side the pattern points to before replacing expensive parts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="article-layout container">
+  <article class="article-body">
+    <div class="key-takeaways">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li><strong>Cold-only hard start:</strong> start with battery condition, glow system, fuel prime/air and codes; compression comes after.</li>
+        <li><strong>Hot-only hard start:</strong> start with hot primer behaviour, battery/starter draw when heat-soaked, codes/live temperature data — then pump internals (diesel) or fuel-pressure leak-down (petrol).</li>
+        <li><strong>A hot hard start alone does not convict the injection pump.</strong> On a 1KZ-TE, pump wear is possible, but so is air, a weak battery/starter, or a sensor/ECU issue.</li>
+        <li><strong>Record two voltages:</strong> cranking voltage cold and cranking voltage hot. The comparison is free and highly informative.</li>
+        <li><strong>Do not use ether or random “hot start” tricks</strong> as a diagnostic shortcut.</li>
+      </ul>
+    </div>
+
+    <h2 id="why">Why temperature changes the diagnosis</h2>
+    <p>Diesel ignition depends on compression heat, glow heat when cold, and fuel arriving at the right pressure and time. When the engine is cold, the glow system and battery do much more work. When the engine is hot, glow matters much less — but fuel in the pump and lines is thinner, the starter and battery are heat-soaked, and electrical components can behave differently.</p>
+    <p>Petrol engines add another layer: a coolant-temperature sensor that is biased can make the mixture wrong when hot, a fuel pump check valve can let pressure bleed down, and a hot starter can draw more current. So before touching anything, write down the exact pattern:</p>
+    <ul>
+      <li>How long after shutdown does it struggle? (Immediately? 5–30 minutes? Only after an hour? Only on hot days?)</li>
+      <li>How cold is “cold”? (5°C? 15°C? Freezing?)</li>
+      <li>Does it fire at all? Does it need extra cranking, glow cycles or throttle?</li>
+      <li>Does it smell of raw fuel, blow white/black smoke, or simply crank slowly?</li>
+    </ul>
+
+    <h2 id="cold">Cold-only hard starting: the test order</h2>
+
+    <h3>1. Battery load test and connections</h3>
+    <p>Cold cranking is the hardest job the battery does. A battery that seems fine in summer can collapse at 5°C. Load-test it, check terminal condition and engine earths, and record cranking voltage. If the battery is more than about four or five years old, it deserves a proper test rather than a guess.</p>
+
+    <h3>2. Glow system (diesel)</h3>
+    <p>Watch the glow lamp on a cold start. On a 1KZ-TE, a lamp that flashes briefly or never comes on is a clue, but the lamp is only an indicator — it does not prove each glow plug is heating. Check the glow relay/fuse and supply circuit, then test the glow plugs and their feed according to the manual. Glow faults are common and relatively cheap compared with a pump.</p>
+
+    <h3>3. Fuel prime, filter and air</h3>
+    <p>Pump the hand primer on a cold engine. It should firm up and hold. A primer that stays soft points to air entering the supply side or a restriction — check the filter, primer, hose clamps and fuel quality. Air in the fuel can make a cold start much harder and may also cause rough running and white smoke.</p>
+
+    <h3>4. Codes and temperature-related sensors</h3>
+    <p>Read codes before clearing anything: see our <a href="/articles/1kz-te-diagnostic-codes-m-obd.html">1KZ-TE diagnostic code guide</a>. A coolant-temperature or fuel-temperature sensor code can explain a bad cold start. For petrol 4Runners, scan OBD-II codes and compare the coolant-temperature reading with ambient temperature after an overnight cold soak.</p>
+
+    <h3>5. Compression and injectors</h3>
+    <p>If battery, glow, air and codes are good and it still struggles cold, a compression test (and injector condition) is the next evidence. Low compression from worn rings, valves or a head/gasket issue shows up most when the engine is cold. This is a bigger job; have a workshop do it if you do not have the tools.</p>
+
+    <h2 id="hot">Hot-only hard starting: the test order</h2>
+
+    <h3>1. Hot primer test</h3>
+    <p>Immediately after a hot shutdown, try the primer before cranking. If it is soft when hot but firm when cold, air or fuel supply is the lead. Check for seepage at the filter/primer, loose hose clamps and a filter that is due. Diesels can draw air through a hose that looks fine.</p>
+
+    <h3>2. Compare hot and cold cranking voltage</h3>
+    <p>Measure battery voltage while cranking cold, then again within the hot-restart window. If the hot cranking voltage drops much lower or cranking sounds noticeably slower, the battery, starter, cables or heat-soaked connections need attention before you blame the pump.</p>
+
+    <h3>3. Read codes and live temperature data</h3>
+    <p>On a 1KZ-TE, read flash codes. If you have access to suitable live data, compare coolant and fuel temperature readings with reality: a sensor that reads far hotter or colder than the engine can distort fuelling and timing. On petrol 5VZ-FE/3RZ-FE, a biased coolant-temperature sensor can make hot starts too lean or rich.</p>
+
+    <h3>4. Fuel-pressure leak-down (petrol)</h3>
+    <p>For petrol 4Runners, a fuel-pressure gauge can show whether pressure drops quickly after shutdown. A leaking injector, a failing pressure regulator or a pump check valve can cause hot-start trouble. Also check spark plugs for fuel fouling and the condition of the ignition system.</p>
+
+    <h3>5. Injection pump assessment (diesel)</h3>
+    <p>If hot primer is firm, there is no air, battery/starter draw is normal hot, codes are clean and it still only struggles hot, the 1KZ-TE injection pump internals become a stronger suspect. This is a known high-pressure wear item, and a diesel specialist can assess it properly. Ask for their test evidence before authorising a pump replacement or rebuild, and get a quote that includes injectors, timing belt and labour if the pump comes off.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Clue</th><th>Points more toward</th><th>First test</th></tr></thead>
+        <tbody>
+          <tr><td>Struggles on cold mornings, fine when warm</td><td>Glow system, battery, air, compression</td><td>Battery load test, glow circuit, primer</td></tr>
+          <tr><td>Starts instantly cold, struggles 5–30 min after shutdown</td><td>Pump internals, hot fuel prime, heat-soaked starter/battery, sensors</td><td>Hot primer, hot cranking voltage, codes/live data</td></tr>
+          <tr><td>Soft primer hot or cold</td><td>Air in fuel, filter/primer, supply restriction</td><td>Find the air leak; replace filter</td></tr>
+          <tr><td>Slow crank when hot, fast when cold</td><td>Battery, starter, cables/earths, heat soak</td><td>Cranking voltage cold vs hot; earth voltage drops</td></tr>
+          <tr><td>White smoke + coolant loss + milky oil</td><td>Possible combustion leak</td><td>Pressure test, combustion-gas test</td></tr>
+          <tr><td>Petrol: long crank hot, fine cold</td><td>Fuel pressure leak-down, ECT signal, injectors</td><td>Fuel-pressure leak-down, OBD-II live data</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="tricks">Skip the “hot start tricks”</h2>
+    <p>You may find forum posts suggesting pouring cold water on the injection pump, wiring a switch to the spill valve, or using starting fluid. Do not. Pouring water on a hot pump can cause thermal shock and damage; wiring or jumping pump circuits risks damaging the ECU and creating a fire hazard; ether on a glow-plug diesel can ignite violently. These tricks do not prove anything and can turn an affordable repair into an expensive one.</p>
+
+    <div class="article-cta">
+      <p class="eyebrow eyebrow--light" style="color:#f2b544;">Hard start? Let’s narrow it.</p>
+      <h3>Give us the temperature pattern and what you have tried.</h3>
+      <p>A Remote Diagnostic Review ranks the likely causes for hot, cold or mixed hard-starting, gives you the safe tests in order and tells you what not to buy yet.</p>
+      <a class="btn btn--light" href="/wizard.html">Run the free wizard <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--outline-light" href="/review.html">See the review · $119</a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar" aria-hidden="true">3G</div>
+      <p><strong>3rdGen Rescue</strong>Independent diagnostic research for 1996–2002 4Runner, Hilux Surf and Prado 90 owners. Written by a former licensed electrician and cross-checked against Toyota factory service information. Not affiliated with Toyota. <a href="/about.html">Read the disclosure</a>.</p>
+    </div>
+
+    <nav class="article-nav" aria-label="Related guides">
+      <a href="/articles/1kz-te-crank-no-start-diagnostic.html"><span>Related</span>1KZ-TE cranks, won’t start →</a>
+      <a href="/articles/1kz-te-diagnostic-codes-m-obd.html"><span>Also read</span>1KZ-TE diagnostic codes →</a>
+    </nav>
+  </article>
+
+  <aside class="article-aside">
+    <div class="aside-card aside-card--ink">
+      <h3>Hot or cold — which is it?</h3>
+      <p>Tell us the exact pattern and what you have tested. We will rank the likely causes and the cheapest tests for your truck.</p>
+      <a class="btn btn--accent" href="#" data-checkout="review">Start a review · $119 <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--outline-light" href="/sample-report.html" style="margin-top:8px;">See the sample report</a>
+    </div>
+    <div class="aside-card toc">
+      <h3>On this page</h3>
+      <ul>
+        <li><a href="#why">Why temperature matters</a></li>
+        <li><a href="#cold">Cold-only hard start</a></li>
+        <li><a href="#hot">Hot-only hard start</a></li>
+        <li><a href="#tricks">Skip the hot-start tricks</a></li>
+      </ul>
+    </div>
+    <div class="aside-card">
+      <h3>Free glovebox PDF</h3>
+      <p>Print the 1KZ-TE no-start and overheating first steps.</p>
+      <a class="btn btn--primary btn--sm" href="/checklist.html">Get the free checklist <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" aria-label="3rdGen Rescue home">
+          <span class="brand-mark" aria-hidden="true"><span>3</span></span>
+          <span class="brand-text"><strong>3rdGen</strong><em>Rescue</em></span>
+        </a>
+        <p>Independent, test-first diagnostic help for 1996–2002 Toyota 4Runner, Hilux Surf and Prado 90 owners. Built from factory service manuals, real-world owner questions and careful AI-assisted research.</p>
+        <p class="tiny">Not affiliated with, endorsed by, or sponsored by Toyota Motor Corporation or any of its affiliates. Toyota, 4Runner, Hilux Surf and Land Cruiser Prado are trademarks of their respective owners and are used here only to describe vehicle compatibility.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Diagnose</h3>
+        <ul>
+          <li><a href="/wizard.html">Free symptom wizard</a></li>
+          <li><a href="/checklist.html">Free roadside checklist</a></li>
+          <li><a href="/kit.html">The Rescue Kit</a></li>
+          <li><a href="/review.html">Remote Diagnostic Review</a></li>
+          <li><a href="/sample-report.html">Sample report</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Learn</h3>
+        <ul>
+          <li><a href="/articles/1kz-te-overheating-what-to-check.html">1KZ-TE overheating</a></li>
+          <li><a href="/articles/1kz-te-crank-no-start-diagnostic.html">1KZ-TE crank, no start</a></li>
+          <li><a href="/articles/1kz-te-diagnostic-codes-m-obd.html">1KZ-TE diagnostic codes</a></li>
+          <li><a href="/articles/3rd-gen-4runner-no-start-5vz-fe-3rz-fe.html">4Runner no-start checklist</a></li>
+          <li><a href="/articles/index.html">All guides</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Help &amp; legal</h3>
+        <ul>
+          <li><a href="/about.html">About &amp; disclosure</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/terms.html">Terms of service</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="/refunds.html">Refund policy</a></li>
+          <li><a href="/disclaimer.html">Safety disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 3rdGen Rescue. Operated from New Zealand. Prices in USD unless stated.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="waitlist-dialog" aria-labelledby="waitlist-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close">×</button>
+      <p class="eyebrow">Founding slots</p>
+      <h2 id="waitlist-title">Checkout is being switched on now.</h2>
+      <p id="waitlist-copy">Leave your email and we'll send the checkout link the moment the next review slot (or the Rescue Kit) is live. No spam, no cold emails — just the launch link you asked for.</p>
+      <form class="form" id="waitlist-form" action="https://formsubmit.co/devonivey@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="3rdGen Rescue launch-list request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://devonsgittynz.github.io/thanks.html?waitlist=1">
+        <input type="hidden" name="interest" id="waitlist-interest" value="Remote Diagnostic Review">
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="field">
+          <span>What are you trying to diagnose? <em>(optional)</em></span>
+          <input type="text" name="symptom" placeholder="e.g. 1998 Surf 1KZ-TE cranks but won't start">
+        </label>
+        <label class="check">
+          <input type="checkbox" name="consent" required>
+          <span>I agree to be contacted once about 3rdGen Rescue launch access. I can ask to be deleted at any time. See the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span>
+        </label>
+        <button class="btn btn--primary btn--block" type="submit">Send me the launch link</button>
+        <p class="form-note">Prefer email? Write to <a href="mailto:devonivey@gmail.com">devonivey@gmail.com</a>. This form is delivered by FormSubmit; no payment details are collected here.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

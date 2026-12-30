@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Use AI as a Mechanic Without Getting Confident Nonsense (Prompt Guide) | 3rdGen Rescue</title>
+  <meta name="description" content="AI can help you diagnose a car — if you force it to ask questions, separate facts from guesses, rank cheap tests first and stop at safety red flags. Five copy-paste prompts and the rules that keep you safe.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://devonsgittynz.github.io/articles/ai-mechanic-prompts.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="3rdGen Rescue">
+  <meta property="og:title" content="How to Use AI as a Mechanic Without Getting Confident Nonsense">
+  <meta property="og:description" content="Five prompts that make an AI ask for evidence, test cheap things first and flag safety stops.">
+  <meta property="og:url" content="https://devonsgittynz.github.io/articles/ai-mechanic-prompts.html">
+  <meta property="og:image" content="https://devonsgittynz.github.io/assets/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Use AI as a Mechanic Without Getting Confident Nonsense">
+  <meta name="twitter:description" content="Five prompts that make an AI ask for evidence, test cheap things first and flag safety stops.">
+  <meta name="twitter:image" content="https://devonsgittynz.github.io/assets/img/og-default.png">
+  <meta name="theme-color" content="#17211b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js"></script>
+  <script defer src="/assets/js/main.js"></script>
+  
+  <script defer src="/assets/js/article.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"How to Use AI as a Mechanic Without Getting Confident Nonsense (Prompt Guide) | 3rdGen Rescue","description":"AI can help you diagnose a car — if you force it to ask questions, separate facts from guesses, rank cheap tests first and stop at safety red flags. Five copy-paste prompts and the rules that keep you safe.","url":"https://devonsgittynz.github.io/articles/ai-mechanic-prompts.html","isPartOf":{"@type":"WebSite","name":"3rdGen Rescue","url":"https://devonsgittynz.github.io/"}}</script>
+</head>
+<body class="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement" role="note">
+    <span class="announcement__tag">Free</span>
+    <span>New: the 1KZ-TE Roadside Rescue Checklist — no email required.</span>
+    <a href="/checklist.html">Get the PDF <span aria-hidden="true">→</span></a>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="3rdGen Rescue home">
+        <span class="brand-mark" aria-hidden="true"><span>3</span></span>
+        <span class="brand-text"><strong>3rdGen</strong><em>Rescue</em></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/wizard.html">Free wizard</a><a href="/kit.html">Rescue Kit</a><a href="/review.html">Diagnostic Review</a><a href="/articles/index.html" class="is-active" aria-current="page">Guides</a><a href="/about.html">About</a><a href="/wizard.html" class="btn btn--sm btn--primary header-cta">Free symptom check <span class="arrow" aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<section class="article-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/articles/index.html">Guides</a><span>/</span><span aria-current="page">AI mechanic prompts</span></nav>
+    <div class="article-hero__meta"><span class="tag tag--orange">AI · Diagnostic method</span><span>Updated 30 December 2026</span><span>9 min read</span></div>
+    <h1>How to use AI as a mechanic without getting confident nonsense.</h1>
+    <p class="lead">AI is brilliant at structuring a messy problem and terrible at knowing what your truck is actually doing. Use it as a junior research assistant — not an oracle — and it becomes a genuinely useful diagnostic tool.</p>
+    <div class="article-banner">
+      <div class="article-banner__inner">
+        <p class="article-banner__label">The short version</p>
+        <p class="article-banner__title">Give it evidence. Make it ask questions. Make it rank cheap tests first. Make it state what would prove it wrong.</p>
+        <p class="article-banner__sub">Works with any capable AI chat tool. Do not paste personal details, number plates or VINs you do not need to share.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="article-layout container">
+  <article class="article-body">
+    <div class="key-takeaways">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li><strong>AI does not know your truck.</strong> It only knows what you tell it (plus general training data). Vague input produces confident, generic, sometimes wrong output.</li>
+        <li><strong>Force a question-first mode.</strong> Ask the AI to list the missing facts it needs before suggesting parts.</li>
+        <li><strong>Require ranked tests with costs and failure criteria.</strong> If a test cannot change the next step, it is not worth doing yet.</li>
+        <li><strong>Ask what would prove it wrong.</strong> Good diagnosis is about ruling things out, not collecting agreement.</li>
+        <li><strong>Safety beats certainty.</strong> No AI output should talk you into driving an overheating, smoking, knocking or fuel-leaking vehicle.</li>
+      </ul>
+    </div>
+
+    <h2 id="rules">Five rules for using AI on a real fault</h2>
+    <ol>
+      <li><strong>You are the sensor.</strong> The AI cannot hear the starter, see the smoke colour or smell fuel. Describe observations precisely: when it happens, how long, temperature, sound, smoke, warning lights, fuel level.</li>
+      <li><strong>Never let it skip the basics.</strong> Battery voltage, earths, fluid levels, codes and air/fuel supply come before expensive parts. If the AI jumps straight to a pump or ECU, make it back up.</li>
+      <li><strong>Ask for the test, not just the verdict.</strong> “How do I check that safely, what result would confirm it, and what result would rule it out?”</li>
+      <li><strong>Feed it real results and ask it to update.</strong> Each measurement should change the ranking. If nothing changes, the AI is just agreeing with you.</li>
+      <li><strong>Stop at red flags.</strong> Overheating, fuel leaks, smoke, knocking, brakes or steering issues mean a physical inspection — not another prompt.</li>
+    </ol>
+
+    <h2 id="prompt-1">Prompt 1 — The question-first intake</h2>
+    <p>Use this when you are not sure what information matters. It stops the AI from guessing before it has enough facts.</p>
+    <div class="callout callout--info">
+      <span class="callout__label">Copy-paste prompt</span>
+      <p>“Act as a careful automotive diagnostic researcher. Do not guess yet. I have a [year, model, engine, transmission] with [main symptom]. Here is what I know so far: [paste your notes]. Before suggesting any parts, ask me up to 8 questions that would most change your diagnosis. For each question, explain briefly why the answer matters. Then stop and wait for my answers.”</p>
+    </div>
+
+    <h2 id="prompt-2">Prompt 2 — Ranked hypotheses and cheap tests</h2>
+    <p>After you answer the questions, use this to turn the conversation into a plan.</p>
+    <div class="callout callout--info">
+      <span class="callout__label">Copy-paste prompt</span>
+      <p>“Based only on the evidence above, list the top 5 likely causes in order of probability and consequence. For each one, state: (a) the evidence for and against, (b) the cheapest safe test I can do with [list your tools], (c) the expected result if that cause is right, and (d) what result would rule it out. Then give me a numbered test order and a ‘do not buy yet’ list. If any symptom is a safety red flag, put that first.”</p>
+    </div>
+
+    <h2 id="prompt-3">Prompt 3 — Decode a fault code properly</h2>
+    <p>Codes name circuits, not parts. This prompt keeps the AI honest about that.</p>
+    <div class="callout callout--info">
+      <span class="callout__label">Copy-paste prompt</span>
+      <p>“My [year/model/engine] has code [number] with freeze-frame/live data [paste data]. Explain what the code means for this engine, what circuit(s) it covers, and what it does NOT prove. List the 3 cheapest checks first, the connector/pin or component to inspect, and the most expensive mistake people make with this code. Do not tell me to replace a part unless a specific test result would justify it.”</p>
+    </div>
+
+    <h2 id="prompt-4">Prompt 4 — Update the diagnosis with test results</h2>
+    <p>This is where most people use AI badly: they ask once and stop. Feed the results back and force a revision.</p>
+    <div class="callout callout--info">
+      <span class="callout__label">Copy-paste prompt</span>
+      <p>“Here are the results of tests 1–3: [paste measurements/observations]. Re-rank the likely causes. For each, say whether it is now more likely, less likely or unchanged, and why. If the results contradict your earlier advice, say so explicitly. Then give me only the next 1–2 tests and tell me when I should stop and take it to a specialist.”</p>
+    </div>
+
+    <h2 id="prompt-5">Prompt 5 — Mechanic-handoff brief</h2>
+    <p>If you decide to take it to a workshop, walk in with a concise brief instead of “it’s making a weird noise”.</p>
+    <div class="callout callout--info">
+      <span class="callout__label">Copy-paste prompt</span>
+      <p>“Turn my notes into a one-page brief for a mechanic. Include: vehicle details, symptom timeline, conditions when it happens, measurements already taken, codes and freeze-frame data, tests already ruled out, parts replaced, and the three questions I want answered before work starts. Keep it factual and under 350 words. Do not add facts I did not give you.”</p>
+    </div>
+
+    <h2 id="bad-answers">How to spot a bad AI answer</h2>
+    <ul>
+      <li><strong>It names a part before asking about basics.</strong> “Replace the injection pump” is a red flag if glow, battery, air and codes have not been checked.</li>
+      <li><strong>It invents exact specifications</strong> without a source or manual reference. Ask for the manual section or treat it as unverified.</li>
+      <li><strong>It agrees with your theory without testing alternatives.</strong> Ask what evidence would rule your theory out.</li>
+      <li><strong>It gives unsafe shortcuts</strong> (starting fluid on a glow-plug diesel, jumping pump components, driving on a known overheating engine). Stop there.</li>
+      <li><strong>It ignores the danger.</strong> Any answer that does not put stop-driving red flags first is not a plan.</li>
+    </ul>
+
+    <h2 id="privacy">Keep your data clean</h2>
+    <p>Do not paste your VIN, number plate, address or personal details unless you need to. Photos can be cropped to the engine bay and should not show documents or faces. In our paid Review, your intake is used only for your report and is not used to train public AI models. See the <a href="/privacy.html">privacy policy</a>.</p>
+
+    <div class="article-cta">
+      <p class="eyebrow eyebrow--light" style="color:#f2b544;">Want the done-for-you version?</p>
+      <h3>Twelve prompts + a human-checked report.</h3>
+      <p>The Rescue Kit includes the full AI Mechanic Prompt Pack with a 1KZ-TE and 3rd-gen 4Runner evidence sheet. If you would rather hand us the problem, a Remote Diagnostic Review does the research and safety check for you.</p>
+      <a class="btn btn--light" href="/kit.html">See the Rescue Kit · $59 <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--outline-light" href="/review.html">See the review · $119</a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar" aria-hidden="true">3G</div>
+      <p><strong>3rdGen Rescue</strong>Independent diagnostic research for 1996–2002 4Runner, Hilux Surf and Prado 90 owners. Written by a former licensed electrician who builds AI tools. Not affiliated with Toyota. <a href="/about.html">Read the disclosure</a>.</p>
+    </div>
+
+    <nav class="article-nav" aria-label="Related guides">
+      <a href="/articles/1kz-te-crank-no-start-diagnostic.html"><span>Related</span>1KZ-TE cranks, won’t start →</a>
+      <a href="/articles/index.html"><span>Browse</span>All field guides →</a>
+    </nav>
+  </article>
+
+  <aside class="article-aside">
+    <div class="aside-card aside-card--ink">
+      <h3>The AI Mechanic Prompt Pack</h3>
+      <p>12 copy-paste prompts plus printable evidence sheets, included in the 3rdGen Rescue Kit.</p>
+      <a class="btn btn--accent" href="#" data-checkout="kit">Get the Kit · $59 <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--outline-light" href="/sample-report.html" style="margin-top:8px;">See the review sample</a>
+    </div>
+    <div class="aside-card toc">
+      <h3>On this page</h3>
+      <ul>
+        <li><a href="#rules">Five rules</a></li>
+        <li><a href="#prompt-1">Prompt 1: question-first intake</a></li>
+        <li><a href="#prompt-2">Prompt 2: ranked hypotheses</a></li>
+        <li><a href="#prompt-3">Prompt 3: decode a code</a></li>
+        <li><a href="#prompt-4">Prompt 4: update with results</a></li>
+        <li><a href="#prompt-5">Prompt 5: mechanic handoff</a></li>
+        <li><a href="#bad-answers">Spotting bad answers</a></li>
+      </ul>
+    </div>
+    <div class="aside-card">
+      <h3>Free wizard</h3>
+      <p>Prefer a deterministic checklist? Run the free symptom wizard — no email required.</p>
+      <a class="btn btn--primary btn--sm" href="/wizard.html">Run the wizard <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" aria-label="3rdGen Rescue home">
+          <span class="brand-mark" aria-hidden="true"><span>3</span></span>
+          <span class="brand-text"><strong>3rdGen</strong><em>Rescue</em></span>
+        </a>
+        <p>Independent, test-first diagnostic help for 1996–2002 Toyota 4Runner, Hilux Surf and Prado 90 owners. Built from factory service manuals, real-world owner questions and careful AI-assisted research.</p>
+        <p class="tiny">Not affiliated with, endorsed by, or sponsored by Toyota Motor Corporation or any of its affiliates. Toyota, 4Runner, Hilux Surf and Land Cruiser Prado are trademarks of their respective owners and are used here only to describe vehicle compatibility.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Diagnose</h3>
+        <ul>
+          <li><a href="/wizard.html">Free symptom wizard</a></li>
+          <li><a href="/checklist.html">Free roadside checklist</a></li>
+          <li><a href="/kit.html">The Rescue Kit</a></li>
+          <li><a href="/review.html">Remote Diagnostic Review</a></li>
+          <li><a href="/sample-report.html">Sample report</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Learn</h3>
+        <ul>
+          <li><a href="/articles/1kz-te-overheating-what-to-check.html">1KZ-TE overheating</a></li>
+          <li><a href="/articles/1kz-te-crank-no-start-diagnostic.html">1KZ-TE crank, no start</a></li>
+          <li><a href="/articles/1kz-te-diagnostic-codes-m-obd.html">1KZ-TE diagnostic codes</a></li>
+          <li><a href="/articles/3rd-gen-4runner-no-start-5vz-fe-3rz-fe.html">4Runner no-start checklist</a></li>
+          <li><a href="/articles/index.html">All guides</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Help &amp; legal</h3>
+        <ul>
+          <li><a href="/about.html">About &amp; disclosure</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/terms.html">Terms of service</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
+          <li><a href="/refunds.html">Refund policy</a></li>
+          <li><a href="/disclaimer.html">Safety disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 3rdGen Rescue. Operated from New Zealand. Prices in USD unless stated.</p>
+      <p><a href="#main">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="waitlist-dialog" aria-labelledby="waitlist-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close">×</button>
+      <p class="eyebrow">Founding slots</p>
+      <h2 id="waitlist-title">Checkout is being switched on now.</h2>
+      <p id="waitlist-copy">Leave your email and we'll send the checkout link the moment the next review slot (or the Rescue Kit) is live. No spam, no cold emails — just the launch link you asked for.</p>
+      <form class="form" id="waitlist-form" action="https://formsubmit.co/devonivey@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="3rdGen Rescue launch-list request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://devonsgittynz.github.io/thanks.html?waitlist=1">
+        <input type="hidden" name="interest" id="waitlist-interest" value="Remote Diagnostic Review">
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="field">
+          <span>What are you trying to diagnose? <em>(optional)</em></span>
+          <input type="text" name="symptom" placeholder="e.g. 1998 Surf 1KZ-TE cranks but won't start">
+        </label>
+        <label class="check">
+          <input type="checkbox" name="consent" required>
+          <span>I agree to be contacted once about 3rdGen Rescue launch access. I can ask to be deleted at any time. See the <a href="/privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span>
+        </label>
+        <button class="btn btn--primary btn--block" type="submit">Send me the launch link</button>
+        <p class="form-note">Prefer email? Write to <a href="mailto:devonivey@gmail.com">devonivey@gmail.com</a>. This form is delivered by FormSubmit; no payment details are collected here.</p>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
